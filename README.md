@@ -1,1 +1,2 @@
-Uncompleted copies of projects completed within Cisco's Data Science Essentials with Python Certification Course
+## Project Directory
+- Blank copies of projects that I conducted in order to complete my certification
